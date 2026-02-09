@@ -1,0 +1,16 @@
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\bin\Debug\net8.0-windows\Bank.exe
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\bin\Debug\net8.0-windows\Bank.deps.json
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\bin\Debug\net8.0-windows\Bank.runtimeconfig.json
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\bin\Debug\net8.0-windows\Bank.dll
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\bin\Debug\net8.0-windows\Bank.pdb
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.Form1.resources
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.csproj.GenerateResource.cache
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.AssemblyInfoInputs.cache
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.AssemblyInfo.cs
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.csproj.CoreCompileInputs.cache
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.dll
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\refint\Bank.dll
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.pdb
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\Bank.genruntimeconfig.cache
+C:\Users\ST02234\OneDrive - Melbourne High School\Documents\C#\API_AV\Bank\obj\Debug\net8.0-windows\ref\Bank.dll
